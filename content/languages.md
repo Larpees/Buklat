@@ -8,7 +8,7 @@
   "audience": "Freshies exploring a language; check your class instructions before installing tools.",
   "author": "Jerald A. Pascual",
   "authorUrl": "https://github.com/JeraldPascual",
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-11",
   "resources": [
     {
       "label": "Programming fundamentals",

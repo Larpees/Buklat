@@ -8,7 +8,7 @@
   "audience": "Incoming IT and Data Science students, including beginners.",
   "author": "Jerald A. Pascual",
   "authorUrl": "https://github.com/JeraldPascual",
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-11",
   "resources": [
     {
       "label": "Git and GitHub",
