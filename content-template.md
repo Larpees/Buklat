@@ -7,7 +7,7 @@
   "summary": "The question this page answers.",
   "audience": "Who should read this and what they should already know.",
   "author": "A consenting contributor's chosen public name",
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-11",
   "resources": [
     {
       "label": "Programming fundamentals",

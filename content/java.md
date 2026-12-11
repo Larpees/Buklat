@@ -8,7 +8,7 @@
   "audience": "Freshies who can already run a Java program and want to practise the language.",
   "author": "Jerald A. Pascual",
   "authorUrl": "https://github.com/JeraldPascual",
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-11",
   "resources": [
     {
       "label": "Programming fundamentals",
