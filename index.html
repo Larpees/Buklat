@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description"
+    content="A student-made starting point for Information Technology and Data Science freshies.">
+  <title>Buklat - Larpees Freshie Guide</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <a class="brand" href="#home" id="brand"><img class="brand-mark" src="assets/icon.svg" width="36" height="36" alt=""><span class="brand-name">Buklat</span><span class="brand-caption">LARPEES GUIDE</span></a>
+    <nav class="topnav" aria-label="Top navigation"><a class="student-pack-badge" href="#git/student-developer-pack" aria-label="GitHub Student Developer Pack" title="Student tools for your first projects. Check eligibility. Not sponsored or affiliated with GitHub."><img src="assets/github-mark.svg" class="pack-octocat" width="18" height="18" alt=""><span>Student Pack</span></a><a href="#resources">Resources</a><a
+        href="#about">About</a></nav>
+    <div class="top-actions"><button class="icon-btn search-trigger" id="search-open" aria-label="Search pages"><span
+          class="label">⌕ &nbsp; Search the guide</span><span class="kbd">Ctrl K</span><span class="mobile-only"
+          aria-hidden="true">⌕</span></button><button class="icon-btn" id="theme-btn"
+        aria-label="Toggle color theme"><span aria-hidden="true">◐</span></button></div>
+  </header>
+  <nav class="docbar" aria-label="Guide sections"><a href="#home">Start here</a><a href="#programming">Foundations</a><a href="#languages">Languages</a><a href="#projects">Projects</a></nav>
+  <div class="mobile-backdrop" id="backdrop"></div>
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="Guide navigation"></nav>
+    <main class="main" id="main-content" tabindex="-1">
+      <div class="content" id="content" tabindex="-1"></div>
+    </main>
+    <aside class="toc" id="toc" aria-label="On this page"></aside>
+  </div>
+  <dialog id="search-dialog" aria-label="Search the guide">
+    <div class="search-modal-header"><span aria-hidden="true">⌕</span><input id="search-input" type="search"
+        placeholder="Search pages, topics, or languages…" aria-label="Search pages, topics, or languages" autocomplete="off"><button class="icon-btn" id="search-close"
+        aria-label="Close search">✕</button></div>
+    <div class="search-results" id="search-results"></div>
+    <p class="sr-only" id="search-status" role="status"></p>
+  </dialog>
+  <noscript><p>This preview needs JavaScript. Read the Markdown pages in the source repository if scripts are unavailable.</p></noscript>
+  <script src="pages.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
