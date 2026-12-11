@@ -153,6 +153,7 @@ dialog::backdrop { background: rgb(0 0 0 / 45%); }
   .main { padding: 0 32px 60px; }
 }
 @media (max-width: 760px) {
+  html { overflow-x: clip; }
   :root { --header-height: 64px; }
   .topbar { height: var(--header-height); gap: 12px; padding: 0 16px; border-bottom: 1px solid var(--border); }
   .brand-name { font-size: 25px; }
@@ -167,7 +168,7 @@ dialog::backdrop { background: rgb(0 0 0 / 45%); }
   .sidebar.open { transform: translateX(0); }
   .mobile-backdrop.show { display: block; position: fixed; inset: 64px 0 0; z-index: 18; background: rgb(0 0 0 / 35%); }
   .main { padding: 0 20px 50px; }
-  .article { padding-top: 28px; }
+  .article { padding-top: 28px; overflow-wrap: anywhere; }
   .page-outline { display: block; margin-bottom: 14px; padding-bottom: 12px; border-bottom: 1px solid var(--border); font-size: 12px; }
   .page-outline summary { cursor: pointer; color: var(--muted); }
   .page-outline nav { padding-top: 8px; }
