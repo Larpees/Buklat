@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-labelledby="title">
+  <title id="title">Buklat</title>
+  <rect x="8" y="8" width="176" height="176" rx="34" fill="#f5f0e6"/>
+  <path d="M96 58 C78 44 56 42 34 49 V137 C56 131 78 136 96 150 C114 136 136 131 158 137 V49 C136 42 114 44 96 58 Z M96 58 V150" fill="none" stroke="#1c1c1b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 71 Q67 69 80 78 M112 78 Q125 69 142 71" fill="none" stroke="#1c1c1b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M28 129 C53 118 77 124 103 114 S143 97 163 91" fill="none" stroke="#e43c2b" stroke-width="14" stroke-linecap="round"/>
+</svg>
