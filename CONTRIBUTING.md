@@ -260,14 +260,19 @@ Publishing or deploying the site is separate from proposing a contribution.
 
 ## Deployment for maintainers
 
-When publication is explicitly requested, run `bun install --frozen-lockfile`
-and `bun run build`, then publish the contents of [dist/](dist/) as the GitHub
-Pages artifact. For branch-based hosting, copy that output into the configured
-root or docs directory. The output includes `.nojekyll`, fonts, and the icon.
+In repository Settings > Pages, select **GitHub Actions** as the source.
+[The Pages workflow](.github/workflows/pages.yml) installs locked dependencies,
+checks content, builds the guide, and runs browser tests. Pull requests run these
+checks without deploying. A merge into `main` uploads only `dist/` and deploys it
+to GitHub Pages. You can also run the workflow manually from `main`.
+
+Do not deploy the repository root. It contains the HTML shell but excludes the
+generated `pages.js`, so readers would see navigation with no guide content.
+The built output includes `pages.js`, `.nojekyll`, fonts, the icon, and licenses.
 
 Assets use relative paths and page links use hashes, so the same output works
 at `/` and a project path such as `/Buklat/`. Preview both paths before release.
-Development and tests do not deploy the site. See
+Local development and tests do not deploy the site. See
 [GitHub's Pages instructions](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 for hosting configuration.
 
