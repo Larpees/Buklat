@@ -70,9 +70,12 @@ git switch -c docs/clarify-debugging
 ```
 
 Use one branch per feature or focused documentation change, with a short name
-describing that change. Open a pull request into `main`; do not push feature work
-directly to `main`. These are the files most
-contributors will need:
+describing that change. Treat each separately requested bullet as its own change:
+give it a branch and pull request rather than bundling it with the other bullets.
+Start each branch from an up-to-date `main`, so unrelated work does not enter its
+diff. Open pull requests into `main`; do not push feature work directly to `main`.
+
+These are the files most contributors will need:
 
 | Change | Edit here |
 | --- | --- |
@@ -248,10 +251,50 @@ git push -u origin docs/clarify-debugging
 ```
 
 Open a pull request against the main project and fill in the
-[pull request template](.github/pull_request_template.md). Explain the student
-question, what changed, which commands passed, and any unverified details. Include
-screenshots for visual changes. Keep unrelated changes in a separate pull request
-and ask another student to review before merging.
+[pull request template](.github/pull_request_template.md). Use the `/pr` format
+below. If your coding assistant provides the `/pr` skill, invoke it when drafting
+the body. You can use the same format by hand; no assistant is required.
+
+### Pull request body
+
+Use these three sections and keep the description specific to the change:
+
+````markdown
+## Summary
+
+```diff
+- Previous behavior or content
++ New behavior or content
+```
+
+## Evidence
+
+- **Before:** Screenshot, observed output, or failing test.
+  **After:** Screenshot, observed output, or passing test.
+
+## Merge Danger
+
+**Door:** two-way
+
+Describe how to roll back, or explain why the change is hard to reverse.
+
+**Blast Radius:** content
+
+Name the readers, pages, or behavior affected.
+````
+
+For Summary, choose the smallest useful view: a diff, a short file tree, or a
+diagram. Evidence must report what you actually checked. Include desktop and
+mobile screenshots for visual changes, relevant commands and results, and sources
+for changed factual claims. Keep sample content and limits on review explicit.
+
+For Merge Danger, use `two-way` when reverting restores the previous behavior and
+`one-way` when the change destroys data or is otherwise hard to undo. Use a short
+blast-radius label such as `content`, `navigation`, or `deployment`, then explain
+the concrete impact. Remove all unused placeholder instructions before submitting.
+
+Ask another student to review before merging. Publishing a branch or opening a PR
+does not authorize merging it. Keep changes local when local review is requested.
 
 By submitting a contribution, you agree to license your original contribution
 under the project's [MIT License](LICENSE). Only submit material you have the right
