@@ -155,8 +155,10 @@ Readers can use On this page to find an activity on desktop or mobile.
   Tools and trends are not described as required without that evidence.
 - [ ] Personal experience is identified as experience. Names and stories have the
   contributor's consent; student testimonials are not invented.
-- [ ] External resources were opened and the page's `lastReviewed` date updated.
-  The annotations explain who should use each resource and where to start.
+- [ ] The editorial pass checked clarity, examples, and guide links, and updated
+  the page's `lastReviewed` date. Open external sources when adding or changing
+  their claims. Keep any limits on resource review visible; an editorial date
+  does not imply an entire linked course or curriculum has been verified.
 - [ ] Books link to an authorized publisher or open edition. No book PDFs are
   uploaded. PDF links are flagged by the check; use the authorized landing page.
 - [ ] Examples use fictional or approved public data. They contain no secrets,

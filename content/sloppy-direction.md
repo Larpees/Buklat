@@ -8,7 +8,7 @@
   "audience": "Students curious about AI coding tools who want to keep understanding their own programs.",
   "author": "Jerald A. Pascual",
   "authorUrl": "https://github.com/JeraldPascual",
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-11",
   "resources": [
     {
       "label": "Programming fundamentals",

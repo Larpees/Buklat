@@ -8,12 +8,12 @@
   "audience": "Incoming IT and Data Science students, including beginners.",
   "author": "Jerald A. Pascual",
   "authorUrl": "https://github.com/JeraldPascual",
-  "lastReviewed": "2026-12-04",
+  "lastReviewed": "2026-12-11",
   "resources": [
    {
-      "label": "W3Resources",
+      "label": "w3resource Java exercises",
       "url": "https://www.w3resource.com/java-exercises/",
-      "note": "Use the console quiz activity to practise input, conditions, and functions in one language. This related guide page is sample content."
+      "note": "Try Basic Exercises Part-I after practising the quiz here. Attempt an exercise before comparing its solution; individual solutions have not been fully reviewed."
     }
   ]
 }
