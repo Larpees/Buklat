@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/icon.svg" width="96" height="96" alt="Buklat logo">
+</p>
+
 # Buklat
 
 A student-written guide for incoming IT and Data Science students, with a
