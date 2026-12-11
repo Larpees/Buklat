@@ -2,13 +2,13 @@
   <img src="assets/icon.svg" width="96" height="96" alt="Buklat logo">
 </p>
 
-# Buklat
+<h1 align="center">Buklat</h1>
 
+<p align="center">
 A student-written guide for incoming IT and Data Science students, with a
 BULSU-Sarmiento focus. Find a starting point, try a small example, and return
 when you need a topic explained.
-
-Authored by [Jerald A. Pascual](https://github.com/JeraldPascual).
+</p>
 
 ## Where to start
 
