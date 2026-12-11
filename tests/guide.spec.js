@@ -203,6 +203,33 @@ test('mobile menu hides closed links, supports Escape, and closes after navigati
   await expect(page.locator('#sidebar')).toHaveJSProperty('inert', false);
 });
 
+test('mobile contributor links wrap without page-wide scrolling', async ({ page }) => {
+  for (const width of [320, 440]) {
+    await page.setViewportSize({ width, height: 936 });
+    await page.goto('/Buklat/#contributors');
+    await page.reload();
+    await page.evaluate(() => {
+      const link = document.querySelector('.article li a');
+      link.textContent = 'https://github.com/' + 'contributor'.repeat(8);
+      link.dataset.testLongLink = '';
+      const block = document.createElement('pre');
+      block.textContent = 'sample code '.repeat(40);
+      document.querySelector('.article').append(block);
+    });
+    const fits = await page.locator('[data-test-long-link]').evaluate(link => {
+      const bounds = link.getBoundingClientRect();
+      const article = link.closest('.article').getBoundingClientRect();
+      return bounds.left >= article.left && bounds.right <= article.right + 1;
+    });
+    expect(fits).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+    expect(await page.locator('.article pre').evaluate(block => block.scrollWidth > block.clientWidth)).toBe(true);
+    await page.getByRole('button', { name: 'Open navigation', exact: true }).click();
+    await expect(page.locator('#sidebar')).toHaveClass(/open/);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
+  }
+});
+
 test('disabled browser storage does not break reading or session controls', async ({ page }) => {
   await page.addInitScript(() => {
     Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('Disabled', 'SecurityError'); } });
