@@ -67,6 +67,8 @@ a:hover { text-decoration-thickness: 2px; }
 .icon-btn { display: inline-grid; place-items: center; min-width: 38px; height: 38px; border: 1px solid var(--border); border-radius: 3px; background: transparent; color: var(--ink); }
 .icon-btn:hover { background: var(--surface2); }
 #theme-btn { border: 0; }
+#theme-btn span, .search-trigger .mobile-only { line-height: 0; }
+#theme-btn svg, .search-trigger .mobile-only svg { display: block; width: 18px; height: 18px; }
 .search-trigger { display: flex; justify-content: space-between; gap: 24px; padding: 0 10px; border: 2px solid var(--muted); color: var(--muted); font-size: 12px; }
 .kbd { font: 10px ui-monospace, monospace; }
 .menu-btn, .mobile-only { display: none; }
